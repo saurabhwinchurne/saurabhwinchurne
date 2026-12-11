@@ -6,4 +6,3 @@
 ### 🔍 Background Processes (Curiosity)
 When I'm not optimizing clusters, I'm usually exploring:
 *   **AI Models:** Investigating the potential of LLMs in dev workflows.
-*   **Media:** Big fan of character-driven sitcoms like *Scrubs* and *Malcolm in the Middle*.
